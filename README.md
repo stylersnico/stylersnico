@@ -5,7 +5,7 @@ I'm **Nicolas Simond**, Network and Systems Engineer in Geneva, Switzerland. I r
 I've been sharing what I learn on my blog [The Abyss Project](https://www.abyssproject.net/) since 2012, and on its [wiki](https://wiki.abyssproject.net/).
 
 - 🔭 Currently working on: hardening self-hosted apps behind NGINX with Naxsi, CrowdSec and Wazuh
-- 🤖 Also: using Claude Code and local LLMs (Ollama) for ops, documentation and automation, without sending real data out
+- 🤖 Also: using Claude Code, Mistral Vibe and local LLMs (Ollama) for ops, documentation and automation, without sending real data out
 - 📈 Monitoring with PRTG, Grafana and Checkmk
 - 💬 Ask me about NGINX, Naxsi, Veeam, PRTG and Ansible
 - 📫 Reach me: [nicolas-simond.ch](https://www.nicolas-simond.ch/) · [LinkedIn](https://www.linkedin.com/in/simondnicolas)
